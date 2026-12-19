@@ -1,6 +1,6 @@
 # Free Games Monitor
 
-Détecte automatiquement les jeux gratuits et promotions 100% sur **Epic Games Store**, **Steam** et **GOG**, génère un rapport et peut envoyer une notification (Discord / Telegram) à chaque nouveauté.
+Détecte automatiquement les jeux gratuits et promotions 100% sur **Epic Games Store**, **Steam**, **GOG** et via l'API **GamerPower** qui couvre toutes les autres plateformes : **STOVE, IndieGala, Prime Gaming, Ubisoft, itch.io, Xbox, PlayStation, Switch, Android, iOS**… Génère un rapport et peut envoyer une notification (Discord / Telegram) à chaque nouveauté.
 
 > La réclamation des jeux reste manuelle (1 clic par lien) : aucune identifiant n'est requis, conformément aux CGU des plateformes.
 

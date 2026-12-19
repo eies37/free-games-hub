@@ -18,7 +18,7 @@ def aggregate():
     if CACHE["data"] and now - CACHE["fetched_at"] < CACHE_TTL:
         return CACHE["data"]
     offers, errors = [], []
-    for name, fn in [("Epic", monitor.fetch_epic), ("Steam", monitor.fetch_steam), ("GOG", monitor.fetch_gog)]:
+    for name, fn in [("Epic", monitor.fetch_epic), ("Steam", monitor.fetch_steam), ("GOG", monitor.fetch_gog), ("GamerPower", monitor.fetch_gamerpower)]:
         try:
             result = fn()
             offers.extend(result[0] if name == "Steam" else result)
