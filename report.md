@@ -1,8 +1,5 @@
 # Jeux gratuits & promos 100% — 2026-12-20
 
-## 🆕 Nouveautés détectées (1)
-- **Graveyard Keeper** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-21 — [Réclamer](https://www.gamerpower.com/open/graveyard-keeper-epic-games-giveaway)
-
 ## Toutes les offres en cours (111)
 - **Jeu offert (giveaway en cours)** (GOG) — Giveaway GOG en cours —  — [Réclamer](https://www.gog.com/giveaway/claim)
 - **Graveyard Keeper** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-21 — [Réclamer](https://www.gamerpower.com/open/graveyard-keeper-epic-games-giveaway)
