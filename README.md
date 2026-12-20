@@ -37,6 +37,10 @@ Toutes les 6 heures :
 0 */6 * * * cd /chemin/free-games-monitor && python3 free_games_monitor.py --notify >> run.log 2>&1
 ```
 
+## 🌐 Version publique (GitHub Pages)
+
+Le site statique est publié sur **https://eies37.github.io/free-games-hub/** : le workflow `.github/workflows/update-report.yml` régénère `report.json` toutes les 6 h sur la branche par défaut et le dashboard le lit en secours quand aucun serveur local n'est disponible. Active Pages dans *Settings → Pages → Branch: main, / (root)*.
+
 ## Automatisation (GitHub Actions)
 
 Voir `.github/workflows/free-games.yml` : exécution toutes les 6 h, rapport en artifact et notification Discord via secret `DISCORD_WEBHOOK_URL`.
