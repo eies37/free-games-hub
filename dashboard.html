@@ -42,12 +42,7 @@
 <body>
 <header>
   <h1>🎮 Free Games <span>Hub</span></h1>
-  <div class="filters" id="filters">
-    <button data-p="all" class="active">Toutes</button>
-    <button data-p="Epic Games Store">Epic</button>
-    <button data-p="Steam">Steam</button>
-    <button data-p="GOG">GOG</button>
-  </div>
+  <div class="filters" id="filters"></div>
   <span id="status"></span>
   <button id="refresh">↻ Actualiser</button>
 </header>
@@ -69,6 +64,11 @@ function countdown(end){
   const j = Math.floor(ms/864e5), h = Math.floor(ms%864e5/36e5);
   return `<span class="timer">⏳ reste ${j}j ${h}h</span>`;
 }
+function buildFilters(){
+  const plats = ['all', ...new Set(offers.map(o => o.platform))];
+  const box = document.getElementById('filters');
+  box.innerHTML = plats.map(p => `<button data-p="${p}" class="${p===filter?'active':''}">${p==='all'?'Toutes':p}</button>`).join('');
+}
 function render(){
   const list = offers.filter(o => filter==='all' || o.platform===filter);
   grid.innerHTML = list.map(o => `
@@ -83,14 +83,32 @@ function render(){
 }
 async function load(force){
   status.textContent = 'Chargement…';
+  let data = null;
   try {
     const r = await fetch(force ? '/api/refresh' : '/api/free');
-    const data = await r.json();
-    offers = data.offers || [];
-    document.getElementById('errors').innerHTML = (data.errors||[]).map(e=>`<div class="err">${e}</div>`).join('');
-    status.textContent = `${offers.length} offre(s) — maj ${data.fetched_at}`;
-    render();
-  } catch(e){ status.textContent = 'Erreur réseau: ' + e; }
+    const ct = r.headers.get('content-type') || '';
+    if (r.ok && ct.includes('json')) data = await r.json();
+  } catch (e) {}
+  if (!data) {
+    try {
+      const r2 = await fetch('report.json', {cache: 'no-store'});
+      const ct2 = r2.headers.get('content-type') || '';
+      if (r2.ok && ct2.includes('json')) {
+        data = await r2.json();
+        data.fetched_at = (data.generated_at || '').slice(11, 19) || 'hors ligne';
+      }
+    } catch (e) {}
+  }
+  if (!data) {
+    status.textContent = 'Rapport non disponible';
+    document.getElementById('errors').innerHTML = '<div class="err">Rapport pas encore généré — réessaie dans quelques minutes, ou en local : <code>python3 client.py</code> puis http://127.0.0.1:8765</div>';
+    return;
+  }
+  offers = data.offers || [];
+  document.getElementById('errors').innerHTML = (data.errors||[]).map(e=>`<div class="err">${e}</div>`).join('');
+  status.textContent = `${offers.length} offre(s) — maj ${data.fetched_at}`;
+  buildFilters();
+  render();
 }
 document.getElementById('filters').addEventListener('click', e => {
   if(e.target.tagName!=='BUTTON') return;
