@@ -1,12 +1,13 @@
 # Jeux gratuits & promos 100% — 2026-12-20
 
-## Toutes les offres en cours (114)
+## 🆕 Nouveautés détectées (1)
+- **Graveyard Keeper** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-21 — [Réclamer](https://www.gamerpower.com/open/graveyard-keeper-epic-games-giveaway)
+
+## Toutes les offres en cours (111)
 - **Jeu offert (giveaway en cours)** (GOG) — Giveaway GOG en cours —  — [Réclamer](https://www.gog.com/giveaway/claim)
+- **Graveyard Keeper** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-21 — [Réclamer](https://www.gamerpower.com/open/graveyard-keeper-epic-games-giveaway)
 - **Bebok Invasion** (PC, Xbox Series X|S, Xbox One) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/bebok-invasion-xbox-giveaway)
-- **1000xRESIST** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-20 — [Réclamer](https://www.gamerpower.com/open/1000xresist-epic-games-giveaway)
-- **Vampire Party** (PC, Steam) — 100% gratuit (à réclamer) — 2026-12-20 — [Réclamer](https://www.gamerpower.com/open/vampire-party-steam-giveaway)
 - **Circle Empires** (PC, GOG) — 100% gratuit (à réclamer) — 2026-12-21 — [Réclamer](https://www.gamerpower.com/open/circle-empires-gog-giveaway)
-- **Nightholme Playtest (Steam) Key Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — 2026-12-20 — [Réclamer](https://www.gamerpower.com/open/nightholme-playtest-steam-key-giveaway)
 - **Train Sim World 7: Metrolink Holiday Train Pack** (PC, Steam) — 100% gratuit (à réclamer) — 2027-01-04 — [Réclamer](https://www.gamerpower.com/open/train-sim-world-7-metrolink-holiday-train-pack-steam-dlc-giveaway)
 - **Train Simulator Classic: The Holiday Express (Steam) DLC Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — 2027-01-04 — [Réclamer](https://www.gamerpower.com/open/train-simulator-classic-the-holiday-express-steam-dlc-giveaway)
 - **Epic Extras** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2027-01-07 — [Réclamer](https://www.gamerpower.com/open/epic-extras-epic-games-giveaway)
@@ -25,7 +26,6 @@
 - **Kettlebell: Inferno Hotel Afterimage Effect Key Giveaway** (PC) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/kettlebell-inferno-hotel-afterimage-effect-key-giveaway)
 - **Dead by Daylight 100k Bloodpoints Key Giveaway** (PC) — 100% gratuit (à réclamer) — 2026-12-31 — [Réclamer](https://www.gamerpower.com/open/dead-by-daylight-100k-bloodpoints-key-giveaway)
 - **My Darkest Witch** (PC, DRM-Free) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway)
-- **MOLOKAUST** (PC, Itch.io, DRM-Free) — 100% gratuit (à réclamer) — 2026-12-20 — [Réclamer](https://www.gamerpower.com/open/molokaust-itch-io-giveaway)
 - **ANCIENT EVIL** (PC, DRM-Free) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/ancient-evil-pc-giveaway)
 - **Last Room** (PC, DRM-Free) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/last-room-pc-giveaway)
 - **Everwind AW-51 Pack Steam Key Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/everwind-aw-51-pack-steam-key-giveaway)

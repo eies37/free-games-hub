@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T11:35:52.325478+00:00",
-  "count": 114,
-  "new_count": 0,
+  "generated_at": "2026-12-20T16:46:19.111999+00:00",
+  "count": 111,
+  "new_count": 1,
   "offers": [
     {
       "platform": "GOG",
@@ -9,6 +9,14 @@
       "price": "100% gratuit (à réclamer)",
       "url": "https://www.gog.com/giveaway/claim",
       "type": "Giveaway GOG en cours"
+    },
+    {
+      "platform": "PC, Epic Games Store",
+      "title": "Graveyard Keeper",
+      "price": "$19.99",
+      "url": "https://www.gamerpower.com/open/graveyard-keeper-epic-games-giveaway",
+      "end": "2026-12-21",
+      "type": "100% gratuit (à réclamer)"
     },
     {
       "platform": "PC, Xbox Series X|S, Xbox One",
@@ -19,35 +27,11 @@
       "type": "100% gratuit (à réclamer)"
     },
     {
-      "platform": "PC, Epic Games Store",
-      "title": "1000xRESIST",
-      "price": "$19.99",
-      "url": "https://www.gamerpower.com/open/1000xresist-epic-games-giveaway",
-      "end": "2026-12-20",
-      "type": "100% gratuit (à réclamer)"
-    },
-    {
-      "platform": "PC, Steam",
-      "title": "Vampire Party",
-      "price": "$1.99",
-      "url": "https://www.gamerpower.com/open/vampire-party-steam-giveaway",
-      "end": "2026-12-20",
-      "type": "100% gratuit (à réclamer)"
-    },
-    {
       "platform": "PC, GOG",
       "title": "Circle Empires",
       "price": "$8.99",
       "url": "https://www.gamerpower.com/open/circle-empires-gog-giveaway",
       "end": "2026-12-21",
-      "type": "100% gratuit (à réclamer)"
-    },
-    {
-      "platform": "PC, Steam",
-      "title": "Nightholme Playtest (Steam) Key Giveaway",
-      "price": "N/A",
-      "url": "https://www.gamerpower.com/open/nightholme-playtest-steam-key-giveaway",
-      "end": "2026-12-20",
       "type": "100% gratuit (à réclamer)"
     },
     {
@@ -192,14 +176,6 @@
       "price": "$4.99",
       "url": "https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway",
       "end": "N/A",
-      "type": "100% gratuit (à réclamer)"
-    },
-    {
-      "platform": "PC, Itch.io, DRM-Free",
-      "title": "MOLOKAUST",
-      "price": "$10.00",
-      "url": "https://www.gamerpower.com/open/molokaust-itch-io-giveaway",
-      "end": "2026-12-20",
       "type": "100% gratuit (à réclamer)"
     },
     {
