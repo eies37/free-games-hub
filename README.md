@@ -1,6 +1,6 @@
 # Free Games Monitor
 
-Détecte automatiquement les jeux gratuits et promotions 100% sur **Epic Games Store**, **Steam** et **GOG**, génère un rapport et peut envoyer une notification (Discord / Telegram) à chaque nouveauté.
+Détecte automatiquement les jeux gratuits et promotions 100% sur **Epic Games Store**, **Steam**, **GOG** et via l'API **GamerPower** qui couvre toutes les autres plateformes : **STOVE, IndieGala, Prime Gaming, Ubisoft, itch.io, Xbox, PlayStation, Switch, Android, iOS**… Génère un rapport et peut envoyer une notification (Discord / Telegram) à chaque nouveauté.
 
 > La réclamation des jeux reste manuelle (1 clic par lien) : aucune identifiant n'est requis, conformément aux CGU des plateformes.
 
@@ -36,6 +36,10 @@ Toutes les 6 heures :
 ```cron
 0 */6 * * * cd /chemin/free-games-monitor && python3 free_games_monitor.py --notify >> run.log 2>&1
 ```
+
+## 🌐 Version publique (GitHub Pages)
+
+Le site statique est publié sur **https://eies37.github.io/free-games-hub/** : le workflow `.github/workflows/update-report.yml` régénère `report.json` toutes les 6 h sur la branche par défaut et le dashboard le lit en secours quand aucun serveur local n'est disponible. Active Pages dans *Settings → Pages → Branch: main, / (root)*.
 
 ## Automatisation (GitHub Actions)
 

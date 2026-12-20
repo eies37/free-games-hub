@@ -16,7 +16,7 @@ Le serveur Python tourne directement sur le téléphone (Python standard uniquem
    cd free-games-monitor
    python3 client.py
    ```
-3. Ouvre **Chrome** sur le téléphone à l'adresse `http://127.0.0.1:8765`
+3. Ouvre **Chrome** sur le téléphone à l'adresse affichée par le serveur (`http://127.0.0.1:8765`, ou `http://<IP-WiFi>:8765` depuis un autre appareil du même réseau)
    - menu ⋮ → **« Ajouter à l'écran d'accueil »** → l'app s'installe comme une vraie app (icône, plein écran, hors-ligne partiel via le service worker).
 4. Pour lancer le serveur automatiquement à chaque ouverture de Termux, ajoute dans `~/.bashrc` :
    ```bash

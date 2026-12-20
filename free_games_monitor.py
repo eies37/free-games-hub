@@ -18,6 +18,7 @@ STEAM_SEARCH = (
 )
 GOG_FREE = "https://www.gog.com/games/ajax/filtered?mediaType=game&page=1&price=free&sort=popularity"
 GOG_HOME = "https://www.gog.com/"
+GAMERPOWER_API = "https://www.gamerpower.com/api/giveaways"
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
@@ -118,6 +119,27 @@ def fetch_gog():
     return games
 
 
+def fetch_gamerpower():
+    data = json.loads(http_get(GAMERPOWER_API))
+    games = []
+    for g in data:
+        if str(g.get("status", "")).lower() != "active":
+            continue
+        platforms = g.get("platforms") or ""
+        m = re.search(r"\(([^)]+)\)", g.get("title", ""))
+        platform = platforms if platforms else (m.group(1) if m else "Autre")
+        title = re.sub(r"\s*\(([^)]+)\)\s*(Giveaway|giveaway)?\s*$", "", g.get("title", "?")).strip()
+        games.append({
+            "platform": platform,
+            "title": title or g.get("title", "?"),
+            "price": g.get("worth", "Gratuit"),
+            "url": g.get("open_giveaway_url") or g.get("gamerpower_url") or "https://www.gamerpower.com/giveaways",
+            "end": (g.get("end_date") or "")[:10],
+            "type": "100% gratuit (à réclamer)",
+        })
+    return games
+
+
 def send_discord(webhook, message):
     body = json.dumps({"content": message}).encode()
     req = urllib.request.Request(webhook, data=body, headers={"Content-Type": "application/json"})
@@ -141,7 +163,7 @@ def main():
 
     offers = []
     errors = []
-    for name, fn in [("Epic", fetch_epic), ("Steam", fetch_steam), ("GOG", fetch_gog)]:
+    for name, fn in [("Epic", fetch_epic), ("Steam", fetch_steam), ("GOG", fetch_gog), ("GamerPower (toutes plateformes)", fetch_gamerpower)]:
         try:
             result = fn()
             if name == "Steam":
