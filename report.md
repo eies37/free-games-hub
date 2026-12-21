@@ -1,4 +1,4 @@
-# Jeux gratuits & promos 100% — 2026-12-20
+# Jeux gratuits & promos 100% — 2026-12-21
 
 ## Toutes les offres en cours (111)
 - **Jeu offert (giveaway en cours)** (GOG) — Giveaway GOG en cours —  — [Réclamer](https://www.gog.com/giveaway/claim)
