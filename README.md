@@ -37,6 +37,14 @@ Toutes les 6 heures :
 0 */6 * * * cd /chemin/free-games-monitor && python3 free_games_monitor.py --notify >> run.log 2>&1
 ```
 
+## 📦 APK Android
+
+Le dossier `android/` contient une app WebView native (Kotlin) qui ouvre directement le site public.
+
+- **APK sans rien installer** : à chaque push sur `main`, le workflow `.github/workflows/build-apk.yml` compile l'APK et le publie en artifact (onglet **Actions** → dernier run → **free-games-hub-apk**).
+- **Build local** : ouvrir `android/` dans Android Studio → Build → APK, ou `gradle :app:assembleDebug`.
+- L'app charge `https://eies37.github.io/free-games-hub/` (modifiable dans `MainActivity.kt`).
+
 ## 🌐 Version publique (GitHub Pages)
 
 Le site statique est publié sur **https://eies37.github.io/free-games-hub/** : le workflow `.github/workflows/update-report.yml` régénère `report.json` toutes les 6 h sur la branche par défaut et le dashboard le lit en secours quand aucun serveur local n'est disponible. Active Pages dans *Settings → Pages → Branch: main, / (root)*.
