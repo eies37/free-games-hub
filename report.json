@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T00:00:19.469127+00:00",
-  "count": 111,
+  "generated_at": "2026-12-22T06:32:04.478681+00:00",
+  "count": 113,
   "new_count": 2,
   "offers": [
     {
@@ -9,6 +9,22 @@
       "price": "100% gratuit (à réclamer)",
       "url": "https://www.gog.com/giveaway/claim",
       "type": "Giveaway GOG en cours"
+    },
+    {
+      "platform": "PC, Steam",
+      "title": "Teach My Little Sister How To Drive Playtest (Steam) Key Giveaway",
+      "price": "N/A",
+      "url": "https://www.gamerpower.com/open/teach-my-little-sister-how-to-drive-playtest-steam-key-giveaway",
+      "end": "2026-12-31",
+      "type": "100% gratuit (à réclamer)"
+    },
+    {
+      "platform": "PC, Steam",
+      "title": "Let My Family In Playtest (Steam) Key Giveaway",
+      "price": "N/A",
+      "url": "https://www.gamerpower.com/open/let-my-family-in-playtest-steam-key-giveaway",
+      "end": "N/A",
+      "type": "100% gratuit (à réclamer)"
     },
     {
       "platform": "PC, Steam",

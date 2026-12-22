@@ -1,11 +1,13 @@
 # Jeux gratuits & promos 100% — 2026-12-22
 
 ## 🆕 Nouveautés détectées (2)
-- **Avatar Legends: Tagah Character Pack (Steam) DLC Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — 2026-12-27 — [Réclamer](https://www.gamerpower.com/open/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway)
-- **Demonic Mahjong** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-22 — [Réclamer](https://www.gamerpower.com/open/demonic-mahjong-epic-games-giveaway)
+- **Teach My Little Sister How To Drive Playtest (Steam) Key Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — 2026-12-31 — [Réclamer](https://www.gamerpower.com/open/teach-my-little-sister-how-to-drive-playtest-steam-key-giveaway)
+- **Let My Family In Playtest (Steam) Key Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/let-my-family-in-playtest-steam-key-giveaway)
 
-## Toutes les offres en cours (111)
+## Toutes les offres en cours (113)
 - **Jeu offert (giveaway en cours)** (GOG) — Giveaway GOG en cours —  — [Réclamer](https://www.gog.com/giveaway/claim)
+- **Teach My Little Sister How To Drive Playtest (Steam) Key Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — 2026-12-31 — [Réclamer](https://www.gamerpower.com/open/teach-my-little-sister-how-to-drive-playtest-steam-key-giveaway)
+- **Let My Family In Playtest (Steam) Key Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/let-my-family-in-playtest-steam-key-giveaway)
 - **Avatar Legends: Tagah Character Pack (Steam) DLC Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — 2026-12-27 — [Réclamer](https://www.gamerpower.com/open/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway)
 - **Demonic Mahjong** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-22 — [Réclamer](https://www.gamerpower.com/open/demonic-mahjong-epic-games-giveaway)
 - **Bebok Invasion** (PC, Xbox Series X|S, Xbox One) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/bebok-invasion-xbox-giveaway)
