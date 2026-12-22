@@ -1,16 +1,14 @@
 # Jeux gratuits & promos 100% — 2026-12-22
 
-## 🆕 Nouveautés détectées (2)
-- **Teach My Little Sister How To Drive Playtest (Steam) Key Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — 2026-12-31 — [Réclamer](https://www.gamerpower.com/open/teach-my-little-sister-how-to-drive-playtest-steam-key-giveaway)
-- **Let My Family In Playtest (Steam) Key Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/let-my-family-in-playtest-steam-key-giveaway)
+## 🆕 Nouveautés détectées (1)
+- **Dungeon Clawler** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-23 — [Réclamer](https://www.gamerpower.com/open/dungeon-clawler-epic-games-giveaway)
 
-## Toutes les offres en cours (113)
+## Toutes les offres en cours (112)
 - **Jeu offert (giveaway en cours)** (GOG) — Giveaway GOG en cours —  — [Réclamer](https://www.gog.com/giveaway/claim)
+- **Dungeon Clawler** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-23 — [Réclamer](https://www.gamerpower.com/open/dungeon-clawler-epic-games-giveaway)
 - **Teach My Little Sister How To Drive Playtest (Steam) Key Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — 2026-12-31 — [Réclamer](https://www.gamerpower.com/open/teach-my-little-sister-how-to-drive-playtest-steam-key-giveaway)
 - **Let My Family In Playtest (Steam) Key Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/let-my-family-in-playtest-steam-key-giveaway)
 - **Avatar Legends: Tagah Character Pack (Steam) DLC Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — 2026-12-27 — [Réclamer](https://www.gamerpower.com/open/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway)
-- **Demonic Mahjong** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-22 — [Réclamer](https://www.gamerpower.com/open/demonic-mahjong-epic-games-giveaway)
-- **Bebok Invasion** (PC, Xbox Series X|S, Xbox One) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/bebok-invasion-xbox-giveaway)
 - **Train Sim World 7: Metrolink Holiday Train Pack** (PC, Steam) — 100% gratuit (à réclamer) — 2027-01-04 — [Réclamer](https://www.gamerpower.com/open/train-sim-world-7-metrolink-holiday-train-pack-steam-dlc-giveaway)
 - **Train Simulator Classic: The Holiday Express (Steam) DLC Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — 2027-01-04 — [Réclamer](https://www.gamerpower.com/open/train-simulator-classic-the-holiday-express-steam-dlc-giveaway)
 - **Epic Extras** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2027-01-07 — [Réclamer](https://www.gamerpower.com/open/epic-extras-epic-games-giveaway)

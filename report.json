@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T06:32:04.478681+00:00",
-  "count": 113,
-  "new_count": 2,
+  "generated_at": "2026-12-22T18:43:04.214122+00:00",
+  "count": 112,
+  "new_count": 1,
   "offers": [
     {
       "platform": "GOG",
@@ -9,6 +9,14 @@
       "price": "100% gratuit (à réclamer)",
       "url": "https://www.gog.com/giveaway/claim",
       "type": "Giveaway GOG en cours"
+    },
+    {
+      "platform": "PC, Epic Games Store",
+      "title": "Dungeon Clawler",
+      "price": "$14.99",
+      "url": "https://www.gamerpower.com/open/dungeon-clawler-epic-games-giveaway",
+      "end": "2026-12-23",
+      "type": "100% gratuit (à réclamer)"
     },
     {
       "platform": "PC, Steam",
@@ -32,22 +40,6 @@
       "price": "$6.99",
       "url": "https://www.gamerpower.com/open/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway",
       "end": "2026-12-27",
-      "type": "100% gratuit (à réclamer)"
-    },
-    {
-      "platform": "PC, Epic Games Store",
-      "title": "Demonic Mahjong",
-      "price": "$16.99",
-      "url": "https://www.gamerpower.com/open/demonic-mahjong-epic-games-giveaway",
-      "end": "2026-12-22",
-      "type": "100% gratuit (à réclamer)"
-    },
-    {
-      "platform": "PC, Xbox Series X|S, Xbox One",
-      "title": "Bebok Invasion",
-      "price": "$4.49",
-      "url": "https://www.gamerpower.com/open/bebok-invasion-xbox-giveaway",
-      "end": "N/A",
       "type": "100% gratuit (à réclamer)"
     },
     {
