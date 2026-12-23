@@ -1,8 +1,11 @@
 # Jeux gratuits & promos 100% — 2026-12-23
 
+## 🆕 Nouveautés détectées (1)
+- **Fortune Seller** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-24 — [Réclamer](https://www.gamerpower.com/open/fortune-seller-epic-games-giveaway)
+
 ## Toutes les offres en cours (112)
 - **Jeu offert (giveaway en cours)** (GOG) — Giveaway GOG en cours —  — [Réclamer](https://www.gog.com/giveaway/claim)
-- **Dungeon Clawler** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-23 — [Réclamer](https://www.gamerpower.com/open/dungeon-clawler-epic-games-giveaway)
+- **Fortune Seller** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-24 — [Réclamer](https://www.gamerpower.com/open/fortune-seller-epic-games-giveaway)
 - **Teach My Little Sister How To Drive Playtest (Steam) Key Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — 2026-12-31 — [Réclamer](https://www.gamerpower.com/open/teach-my-little-sister-how-to-drive-playtest-steam-key-giveaway)
 - **Let My Family In Playtest (Steam) Key Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/let-my-family-in-playtest-steam-key-giveaway)
 - **Avatar Legends: Tagah Character Pack (Steam) DLC Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — 2026-12-27 — [Réclamer](https://www.gamerpower.com/open/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway)
@@ -13,7 +16,7 @@
 - **Courier of the Dead** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2027-01-03 — [Réclamer](https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway)
 - **Bunnyhop** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-31 — [Réclamer](https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway)
 - **Will Glow the Wisp** (PC, Itch.io, DRM-Free) — 100% gratuit (à réclamer) — 2027-01-05 — [Réclamer](https://www.gamerpower.com/open/will-glow-the-wisp-itchio)
-- **TTPK** (PC) — 100% gratuit (à réclamer) — 2026-12-22 — [Réclamer](https://www.gamerpower.com/open/ttpk-stove-giveaway)
+- **TTPK** (PC) — 100% gratuit (à réclamer) — 2026-12-23 — [Réclamer](https://www.gamerpower.com/open/ttpk-stove-giveaway)
 - **PInlody Midnight Gold** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2027-01-09 — [Réclamer](https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway)
 - **Wondering Heart** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2027-01-09 — [Réclamer](https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway)
 - **World of Tanks Holiday Ops Bonus Code Giveaway** (PC) — 100% gratuit (à réclamer) — 2027-01-11 — [Réclamer](https://www.gamerpower.com/open/world-of-tanks-holiday-ops-bonus-code-giveaway)
