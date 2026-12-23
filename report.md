@@ -1,7 +1,4 @@
-# Jeux gratuits & promos 100% — 2026-12-22
-
-## 🆕 Nouveautés détectées (1)
-- **Dungeon Clawler** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-23 — [Réclamer](https://www.gamerpower.com/open/dungeon-clawler-epic-games-giveaway)
+# Jeux gratuits & promos 100% — 2026-12-23
 
 ## Toutes les offres en cours (112)
 - **Jeu offert (giveaway en cours)** (GOG) — Giveaway GOG en cours —  — [Réclamer](https://www.gog.com/giveaway/claim)
