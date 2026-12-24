@@ -1,15 +1,19 @@
 # Jeux gratuits & promos 100% — 2026-12-24
 
+## 🆕 Nouveautés détectées (2)
+- **Calico** (Epic Games Store, Android, iOS) — 100% gratuit (à réclamer) — 2026-12-31 — [Réclamer](https://www.gamerpower.com/open/calico-mobile-giveaway)
+- **Sea of Stars: Sunset Edition** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-25 — [Réclamer](https://www.gamerpower.com/open/sea-of-stars-sunset-edition-epic-games-giveaway)
+
 ## Toutes les offres en cours (111)
 - **Jeu offert (giveaway en cours)** (GOG) — Giveaway GOG en cours —  — [Réclamer](https://www.gog.com/giveaway/claim)
-- **Fortune Seller** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-24 — [Réclamer](https://www.gamerpower.com/open/fortune-seller-epic-games-giveaway)
+- **Calico** (Epic Games Store, Android, iOS) — 100% gratuit (à réclamer) — 2026-12-31 — [Réclamer](https://www.gamerpower.com/open/calico-mobile-giveaway)
+- **Sea of Stars: Sunset Edition** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-25 — [Réclamer](https://www.gamerpower.com/open/sea-of-stars-sunset-edition-epic-games-giveaway)
 - **Teach My Little Sister How To Drive Playtest (Steam) Key Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — 2026-12-31 — [Réclamer](https://www.gamerpower.com/open/teach-my-little-sister-how-to-drive-playtest-steam-key-giveaway)
 - **Let My Family In Playtest (Steam) Key Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/let-my-family-in-playtest-steam-key-giveaway)
 - **Avatar Legends: Tagah Character Pack (Steam) DLC Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — 2026-12-27 — [Réclamer](https://www.gamerpower.com/open/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway)
 - **Train Sim World 7: Metrolink Holiday Train Pack** (PC, Steam) — 100% gratuit (à réclamer) — 2027-01-04 — [Réclamer](https://www.gamerpower.com/open/train-sim-world-7-metrolink-holiday-train-pack-steam-dlc-giveaway)
 - **Train Simulator Classic: The Holiday Express (Steam) DLC Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — 2027-01-04 — [Réclamer](https://www.gamerpower.com/open/train-simulator-classic-the-holiday-express-steam-dlc-giveaway)
 - **Epic Extras** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2027-01-07 — [Réclamer](https://www.gamerpower.com/open/epic-extras-epic-games-giveaway)
-- **The Dark Meadow** (Epic Games Store, Android, iOS) — 100% gratuit (à réclamer) — 2026-12-24 — [Réclamer](https://www.gamerpower.com/open/the-dark-meadow-mobile-giveaway)
 - **Courier of the Dead** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2027-01-03 — [Réclamer](https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway)
 - **Bunnyhop** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-31 — [Réclamer](https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway)
 - **Will Glow the Wisp** (PC, Itch.io, DRM-Free) — 100% gratuit (à réclamer) — 2027-01-05 — [Réclamer](https://www.gamerpower.com/open/will-glow-the-wisp-itchio)
