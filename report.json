@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T12:59:57.697341+00:00",
-  "count": 111,
-  "new_count": 0,
+  "generated_at": "2026-12-25T22:27:03.712010+00:00",
+  "count": 128,
+  "new_count": 19,
   "offers": [
     {
       "platform": "GOG",
@@ -9,6 +9,70 @@
       "price": "100% gratuit (à réclamer)",
       "url": "https://www.gog.com/giveaway/claim",
       "type": "Giveaway GOG en cours"
+    },
+    {
+      "platform": "PC, Epic Games Store",
+      "title": "The Seven Enchantments",
+      "price": "$9.99",
+      "url": "https://www.gamerpower.com/open/the-seven-enchantments-epic-games-giveaway",
+      "end": "2026-12-29",
+      "type": "100% gratuit (à réclamer)"
+    },
+    {
+      "platform": "PC, Epic Games Store",
+      "title": "DEATHLOOP",
+      "price": "$59.99",
+      "url": "https://www.gamerpower.com/open/deathloop-epic-games-giveaway",
+      "end": "2026-12-26",
+      "type": "100% gratuit (à réclamer)"
+    },
+    {
+      "platform": "PC, GOG",
+      "title": "Memoria",
+      "price": "$19.99",
+      "url": "https://www.gamerpower.com/open/memoria-gog-giveaway",
+      "end": "2026-12-28",
+      "type": "100% gratuit (à réclamer)"
+    },
+    {
+      "platform": "PC, Itch.io",
+      "title": "Hotdog Killer",
+      "price": "$3.50",
+      "url": "https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway",
+      "end": "2027-01-01",
+      "type": "100% gratuit (à réclamer)"
+    },
+    {
+      "platform": "PC, Itch.io",
+      "title": "Labyrinthine Dreams",
+      "price": "$5.00",
+      "url": "https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway",
+      "end": "2027-01-05",
+      "type": "100% gratuit (à réclamer)"
+    },
+    {
+      "platform": "PC, Itch.io, DRM-Free",
+      "title": "Saga of the Moon Priestess",
+      "price": "$5.99",
+      "url": "https://www.gamerpower.com/open/saga-of-the-moon-priestess-itch-io-giveaway",
+      "end": "2026-12-25",
+      "type": "100% gratuit (à réclamer)"
+    },
+    {
+      "platform": "PC, Itch.io",
+      "title": "What Happened to Squad 7",
+      "price": "$1.99",
+      "url": "https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-giveaway",
+      "end": "2027-01-05",
+      "type": "100% gratuit (à réclamer)"
+    },
+    {
+      "platform": "PC, DRM-Free",
+      "title": "Exit Limbo: Opening",
+      "price": "$6.99",
+      "url": "https://www.gamerpower.com/open/exit-limbo-opening-pc",
+      "end": "N/A",
+      "type": "100% gratuit (à réclamer)"
     },
     {
       "platform": "Epic Games Store, Android, iOS",
@@ -19,11 +83,83 @@
       "type": "100% gratuit (à réclamer)"
     },
     {
-      "platform": "PC, Epic Games Store",
-      "title": "Sea of Stars: Sunset Edition",
-      "price": "$34.99",
-      "url": "https://www.gamerpower.com/open/sea-of-stars-sunset-edition-epic-games-giveaway",
+      "platform": "PC, Itch.io, DRM-Free",
+      "title": "NIGHTBELL",
+      "price": "$3.99",
+      "url": "https://www.gamerpower.com/open/nightbell-itch-io-giveaway",
+      "end": "2026-12-31",
+      "type": "100% gratuit (à réclamer)"
+    },
+    {
+      "platform": "PC, Itch.io, DRM-Free",
+      "title": "Dire Echo",
+      "price": "$5.99",
+      "url": "https://www.gamerpower.com/open/dire-echo-itchio-giveaway",
+      "end": "2026-12-31",
+      "type": "100% gratuit (à réclamer)"
+    },
+    {
+      "platform": "PC, Itch.io, DRM-Free",
+      "title": "Liminal Lane",
+      "price": "$1.99",
+      "url": "https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway",
+      "end": "2027-01-01",
+      "type": "100% gratuit (à réclamer)"
+    },
+    {
+      "platform": "PC, Itch.io, DRM-Free",
+      "title": "Poubelle City",
+      "price": "$3.99",
+      "url": "https://www.gamerpower.com/open/poubelle-city-itch-io-giveaway",
       "end": "2026-12-25",
+      "type": "100% gratuit (à réclamer)"
+    },
+    {
+      "platform": "PC, Itch.io",
+      "title": "Easy as Pi",
+      "price": "$3.14",
+      "url": "https://www.gamerpower.com/open/easy-as-pi-itch-io-giveaway",
+      "end": "2027-01-05",
+      "type": "100% gratuit (à réclamer)"
+    },
+    {
+      "platform": "PC, Itch.io, DRM-Free",
+      "title": "Assassin at Crimson Keep",
+      "price": "$4.99",
+      "url": "https://www.gamerpower.com/open/assassin-at-crimson-keep",
+      "end": "2027-01-05",
+      "type": "100% gratuit (à réclamer)"
+    },
+    {
+      "platform": "PC, Itch.io, DRM-Free",
+      "title": "Liminal Space Holiday",
+      "price": "$3.00",
+      "url": "https://www.gamerpower.com/open/liminal-space-holiday-itch-io-giveaway",
+      "end": "2027-01-01",
+      "type": "100% gratuit (à réclamer)"
+    },
+    {
+      "platform": "PC, Itch.io, DRM-Free",
+      "title": "Madness Inside",
+      "price": "$6.99",
+      "url": "https://www.gamerpower.com/open/madness-inside-itch-io-giveaway",
+      "end": "2026-12-31",
+      "type": "100% gratuit (à réclamer)"
+    },
+    {
+      "platform": "PC, Itch.io, DRM-Free",
+      "title": "The Lost Painter",
+      "price": "$2.99",
+      "url": "https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway",
+      "end": "2027-01-01",
+      "type": "100% gratuit (à réclamer)"
+    },
+    {
+      "platform": "PC, Itch.io, DRM-Free",
+      "title": "Maze Burrow",
+      "price": "$2.99",
+      "url": "https://www.gamerpower.com/open/maze-burrow-itch-io-giveaway",
+      "end": "2027-01-05",
       "type": "100% gratuit (à réclamer)"
     },
     {
@@ -251,14 +387,6 @@
       "type": "100% gratuit (à réclamer)"
     },
     {
-      "platform": "PC, DRM-Free",
-      "title": "Leaper",
-      "price": "$4.99",
-      "url": "https://www.gamerpower.com/open/leaper-pc-giveaway",
-      "end": "N/A",
-      "type": "100% gratuit (à réclamer)"
-    },
-    {
       "platform": "PC, Steam",
       "title": "Fantasy Grounds Dragons NPC Dice Pack Volume 1 Steam Key Giveaway",
       "price": "$4.99",
@@ -288,6 +416,14 @@
       "price": "N/A",
       "url": "https://www.gamerpower.com/open/goals-amd-kit-steam-key-giveaway",
       "end": "N/A",
+      "type": "100% gratuit (à réclamer)"
+    },
+    {
+      "platform": "PC, Itch.io, DRM-Free",
+      "title": "Sleep Demon",
+      "price": "$1.99",
+      "url": "https://www.gamerpower.com/open/sleep-demon-itchio-giveaway",
+      "end": "2027-01-01",
       "type": "100% gratuit (à réclamer)"
     },
     {
