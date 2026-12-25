@@ -1,8 +1,4 @@
-# Jeux gratuits & promos 100% — 2026-12-24
-
-## 🆕 Nouveautés détectées (2)
-- **Calico** (Epic Games Store, Android, iOS) — 100% gratuit (à réclamer) — 2026-12-31 — [Réclamer](https://www.gamerpower.com/open/calico-mobile-giveaway)
-- **Sea of Stars: Sunset Edition** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-25 — [Réclamer](https://www.gamerpower.com/open/sea-of-stars-sunset-edition-epic-games-giveaway)
+# Jeux gratuits & promos 100% — 2026-12-25
 
 ## Toutes les offres en cours (111)
 - **Jeu offert (giveaway en cours)** (GOG) — Giveaway GOG en cours —  — [Réclamer](https://www.gog.com/giveaway/claim)
