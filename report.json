@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T12:22:58.907172+00:00",
-  "count": 129,
-  "new_count": 0,
+  "generated_at": "2026-12-26T21:21:43.507223+00:00",
+  "count": 128,
+  "new_count": 1,
   "offers": [
     {
       "platform": "GOG",
@@ -9,6 +9,14 @@
       "price": "100% gratuit (à réclamer)",
       "url": "https://www.gog.com/giveaway/claim",
       "type": "Giveaway GOG en cours"
+    },
+    {
+      "platform": "PC, Epic Games Store",
+      "title": "UNBEATABLE",
+      "price": "$27.99",
+      "url": "https://www.gamerpower.com/open/unbeatable-epic-games-giveaway",
+      "end": "2026-12-27",
+      "type": "100% gratuit (à réclamer)"
     },
     {
       "platform": "PC, Epic Games Store",
@@ -35,14 +43,6 @@
       "type": "100% gratuit (à réclamer)"
     },
     {
-      "platform": "PC, Epic Games Store",
-      "title": "DEATHLOOP",
-      "price": "$59.99",
-      "url": "https://www.gamerpower.com/open/deathloop-epic-games-giveaway",
-      "end": "2026-12-26",
-      "type": "100% gratuit (à réclamer)"
-    },
-    {
       "platform": "PC, GOG",
       "title": "Memoria",
       "price": "$19.99",
@@ -64,14 +64,6 @@
       "price": "$5.00",
       "url": "https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway",
       "end": "2027-01-05",
-      "type": "100% gratuit (à réclamer)"
-    },
-    {
-      "platform": "PC, Itch.io, DRM-Free",
-      "title": "Saga of the Moon Priestess",
-      "price": "$5.99",
-      "url": "https://www.gamerpower.com/open/saga-of-the-moon-priestess-itch-io-giveaway",
-      "end": "2026-12-25",
       "type": "100% gratuit (à réclamer)"
     },
     {

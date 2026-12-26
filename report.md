@@ -1,15 +1,17 @@
 # Jeux gratuits & promos 100% — 2026-12-26
 
-## Toutes les offres en cours (129)
+## 🆕 Nouveautés détectées (1)
+- **UNBEATABLE** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-27 — [Réclamer](https://www.gamerpower.com/open/unbeatable-epic-games-giveaway)
+
+## Toutes les offres en cours (128)
 - **Jeu offert (giveaway en cours)** (GOG) — Giveaway GOG en cours —  — [Réclamer](https://www.gog.com/giveaway/claim)
+- **UNBEATABLE** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-27 — [Réclamer](https://www.gamerpower.com/open/unbeatable-epic-games-giveaway)
 - **Together After Dark** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2027-01-02 — [Réclamer](https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway)
 - **Path of Exile 2: Conquerors of Wraeclast Mystery Box Giveaway** (PC, Steam, Epic Games Store, Playstation 5, Xbox Series X|S) — 100% gratuit (à réclamer) — 2027-01-08 — [Réclamer](https://www.gamerpower.com/open/path-of-exile-2-conquerors-of-wraeclast-mystery-box-pc-ps5-xbox-giveaway)
 - **The Seven Enchantments** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-29 — [Réclamer](https://www.gamerpower.com/open/the-seven-enchantments-epic-games-giveaway)
-- **DEATHLOOP** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-26 — [Réclamer](https://www.gamerpower.com/open/deathloop-epic-games-giveaway)
 - **Memoria** (PC, GOG) — 100% gratuit (à réclamer) — 2026-12-28 — [Réclamer](https://www.gamerpower.com/open/memoria-gog-giveaway)
 - **Hotdog Killer** (PC, Itch.io) — 100% gratuit (à réclamer) — 2027-01-01 — [Réclamer](https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway)
 - **Labyrinthine Dreams** (PC, Itch.io) — 100% gratuit (à réclamer) — 2027-01-05 — [Réclamer](https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway)
-- **Saga of the Moon Priestess** (PC, Itch.io, DRM-Free) — 100% gratuit (à réclamer) — 2026-12-25 — [Réclamer](https://www.gamerpower.com/open/saga-of-the-moon-priestess-itch-io-giveaway)
 - **What Happened to Squad 7** (PC, Itch.io) — 100% gratuit (à réclamer) — 2027-01-05 — [Réclamer](https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-giveaway)
 - **Exit Limbo: Opening** (PC, DRM-Free) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/exit-limbo-opening-pc)
 - **Calico** (Epic Games Store, Android, iOS) — 100% gratuit (à réclamer) — 2026-12-31 — [Réclamer](https://www.gamerpower.com/open/calico-mobile-giveaway)
