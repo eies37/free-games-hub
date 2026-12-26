@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T22:27:03.712010+00:00",
-  "count": 128,
-  "new_count": 19,
+  "generated_at": "2026-12-26T04:29:10.264611+00:00",
+  "count": 129,
+  "new_count": 2,
   "offers": [
     {
       "platform": "GOG",
@@ -9,6 +9,22 @@
       "price": "100% gratuit (à réclamer)",
       "url": "https://www.gog.com/giveaway/claim",
       "type": "Giveaway GOG en cours"
+    },
+    {
+      "platform": "PC, Epic Games Store",
+      "title": "Together After Dark",
+      "price": "$2.99",
+      "url": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway",
+      "end": "2027-01-02",
+      "type": "100% gratuit (à réclamer)"
+    },
+    {
+      "platform": "PC, Steam, Epic Games Store, Playstation 5, Xbox Series X|S",
+      "title": "Path of Exile 2: Conquerors of Wraeclast Mystery Box Giveaway",
+      "price": "N/A",
+      "url": "https://www.gamerpower.com/open/path-of-exile-2-conquerors-of-wraeclast-mystery-box-pc-ps5-xbox-giveaway",
+      "end": "2027-01-08",
+      "type": "100% gratuit (à réclamer)"
     },
     {
       "platform": "PC, Epic Games Store",
@@ -104,14 +120,6 @@
       "price": "$1.99",
       "url": "https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway",
       "end": "2027-01-01",
-      "type": "100% gratuit (à réclamer)"
-    },
-    {
-      "platform": "PC, Itch.io, DRM-Free",
-      "title": "Poubelle City",
-      "price": "$3.99",
-      "url": "https://www.gamerpower.com/open/poubelle-city-itch-io-giveaway",
-      "end": "2026-12-25",
       "type": "100% gratuit (à réclamer)"
     },
     {
