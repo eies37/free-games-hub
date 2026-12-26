@@ -1,9 +1,5 @@
 # Jeux gratuits & promos 100% — 2026-12-26
 
-## 🆕 Nouveautés détectées (2)
-- **Together After Dark** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2027-01-02 — [Réclamer](https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway)
-- **Path of Exile 2: Conquerors of Wraeclast Mystery Box Giveaway** (PC, Steam, Epic Games Store, Playstation 5, Xbox Series X|S) — 100% gratuit (à réclamer) — 2027-01-08 — [Réclamer](https://www.gamerpower.com/open/path-of-exile-2-conquerors-of-wraeclast-mystery-box-pc-ps5-xbox-giveaway)
-
 ## Toutes les offres en cours (129)
 - **Jeu offert (giveaway en cours)** (GOG) — Giveaway GOG en cours —  — [Réclamer](https://www.gog.com/giveaway/claim)
 - **Together After Dark** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2027-01-02 — [Réclamer](https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway)
