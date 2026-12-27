@@ -1,7 +1,4 @@
-# Jeux gratuits & promos 100% — 2026-12-26
-
-## 🆕 Nouveautés détectées (1)
-- **UNBEATABLE** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-27 — [Réclamer](https://www.gamerpower.com/open/unbeatable-epic-games-giveaway)
+# Jeux gratuits & promos 100% — 2026-12-27
 
 ## Toutes les offres en cours (128)
 - **Jeu offert (giveaway en cours)** (GOG) — Giveaway GOG en cours —  — [Réclamer](https://www.gog.com/giveaway/claim)
