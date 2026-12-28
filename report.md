@@ -1,10 +1,11 @@
-# Jeux gratuits & promos 100% — 2026-12-27
+# Jeux gratuits & promos 100% — 2026-12-28
 
 ## 🆕 Nouveautés détectées (1)
-- **Monument Valley 3** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-28 — [Réclamer](https://www.gamerpower.com/open/monument-valley-3-epic-games-giveaway)
+- **Two Skateboards Driving Simulator** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2027-01-10 — [Réclamer](https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway)
 
-## Toutes les offres en cours (128)
+## Toutes les offres en cours (129)
 - **Jeu offert (giveaway en cours)** (GOG) — Giveaway GOG en cours —  — [Réclamer](https://www.gog.com/giveaway/claim)
+- **Two Skateboards Driving Simulator** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2027-01-10 — [Réclamer](https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway)
 - **Monument Valley 3** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-28 — [Réclamer](https://www.gamerpower.com/open/monument-valley-3-epic-games-giveaway)
 - **Together After Dark** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2027-01-02 — [Réclamer](https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway)
 - **Path of Exile 2: Conquerors of Wraeclast Mystery Box Giveaway** (PC, Steam, Epic Games Store, Playstation 5, Xbox Series X|S) — 100% gratuit (à réclamer) — 2027-01-08 — [Réclamer](https://www.gamerpower.com/open/path-of-exile-2-conquerors-of-wraeclast-mystery-box-pc-ps5-xbox-giveaway)

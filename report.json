@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T21:52:00.593834+00:00",
-  "count": 128,
+  "generated_at": "2026-12-28T04:38:09.405249+00:00",
+  "count": 129,
   "new_count": 1,
   "offers": [
     {
@@ -9,6 +9,14 @@
       "price": "100% gratuit (à réclamer)",
       "url": "https://www.gog.com/giveaway/claim",
       "type": "Giveaway GOG en cours"
+    },
+    {
+      "platform": "PC, Epic Games Store",
+      "title": "Two Skateboards Driving Simulator",
+      "price": "$1.79",
+      "url": "https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway",
+      "end": "2027-01-10",
+      "type": "100% gratuit (à réclamer)"
     },
     {
       "platform": "PC, Epic Games Store",
