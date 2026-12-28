@@ -1,8 +1,5 @@
 # Jeux gratuits & promos 100% — 2026-12-28
 
-## 🆕 Nouveautés détectées (1)
-- **Two Skateboards Driving Simulator** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2027-01-10 — [Réclamer](https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway)
-
 ## Toutes les offres en cours (129)
 - **Jeu offert (giveaway en cours)** (GOG) — Giveaway GOG en cours —  — [Réclamer](https://www.gog.com/giveaway/claim)
 - **Two Skateboards Driving Simulator** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2027-01-10 — [Réclamer](https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway)
