@@ -1,8 +1,5 @@
 # Jeux gratuits & promos 100% — 2026-12-29
 
-## 🆕 Nouveautés détectées (1)
-- **Alien: Isolation** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-29 — [Réclamer](https://www.gamerpower.com/open/free-alien-isolation-epic-store)
-
 ## Toutes les offres en cours (127)
 - **Jeu offert (giveaway en cours)** (GOG) — Giveaway GOG en cours —  — [Réclamer](https://www.gog.com/giveaway/claim)
 - **Alien: Isolation** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-29 — [Réclamer](https://www.gamerpower.com/open/free-alien-isolation-epic-store)
