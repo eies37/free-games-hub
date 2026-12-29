@@ -1,13 +1,15 @@
-# Jeux gratuits & promos 100% — 2026-12-28
+# Jeux gratuits & promos 100% — 2026-12-29
 
-## Toutes les offres en cours (129)
+## 🆕 Nouveautés détectées (1)
+- **Alien: Isolation** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-29 — [Réclamer](https://www.gamerpower.com/open/free-alien-isolation-epic-store)
+
+## Toutes les offres en cours (127)
 - **Jeu offert (giveaway en cours)** (GOG) — Giveaway GOG en cours —  — [Réclamer](https://www.gog.com/giveaway/claim)
+- **Alien: Isolation** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-29 — [Réclamer](https://www.gamerpower.com/open/free-alien-isolation-epic-store)
 - **Two Skateboards Driving Simulator** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2027-01-10 — [Réclamer](https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway)
-- **Monument Valley 3** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-28 — [Réclamer](https://www.gamerpower.com/open/monument-valley-3-epic-games-giveaway)
 - **Together After Dark** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2027-01-02 — [Réclamer](https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway)
 - **Path of Exile 2: Conquerors of Wraeclast Mystery Box Giveaway** (PC, Steam, Epic Games Store, Playstation 5, Xbox Series X|S) — 100% gratuit (à réclamer) — 2027-01-08 — [Réclamer](https://www.gamerpower.com/open/path-of-exile-2-conquerors-of-wraeclast-mystery-box-pc-ps5-xbox-giveaway)
 - **The Seven Enchantments** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-29 — [Réclamer](https://www.gamerpower.com/open/the-seven-enchantments-epic-games-giveaway)
-- **Memoria** (PC, GOG) — 100% gratuit (à réclamer) — 2026-12-28 — [Réclamer](https://www.gamerpower.com/open/memoria-gog-giveaway)
 - **Hotdog Killer** (PC, Itch.io) — 100% gratuit (à réclamer) — 2027-01-01 — [Réclamer](https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway)
 - **Labyrinthine Dreams** (PC, Itch.io) — 100% gratuit (à réclamer) — 2027-01-05 — [Réclamer](https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway)
 - **What Happened to Squad 7** (PC, Itch.io) — 100% gratuit (à réclamer) — 2027-01-05 — [Réclamer](https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-giveaway)
@@ -24,7 +26,6 @@
 - **Maze Burrow** (PC, Itch.io, DRM-Free) — 100% gratuit (à réclamer) — 2027-01-05 — [Réclamer](https://www.gamerpower.com/open/maze-burrow-itch-io-giveaway)
 - **Teach My Little Sister How To Drive Playtest (Steam) Key Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — 2026-12-31 — [Réclamer](https://www.gamerpower.com/open/teach-my-little-sister-how-to-drive-playtest-steam-key-giveaway)
 - **Let My Family In Playtest (Steam) Key Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/let-my-family-in-playtest-steam-key-giveaway)
-- **Avatar Legends: Tagah Character Pack (Steam) DLC Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — 2026-12-28 — [Réclamer](https://www.gamerpower.com/open/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway)
 - **Train Sim World 7: Metrolink Holiday Train Pack** (PC, Steam) — 100% gratuit (à réclamer) — 2027-01-04 — [Réclamer](https://www.gamerpower.com/open/train-sim-world-7-metrolink-holiday-train-pack-steam-dlc-giveaway)
 - **Train Simulator Classic: The Holiday Express (Steam) DLC Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — 2027-01-04 — [Réclamer](https://www.gamerpower.com/open/train-simulator-classic-the-holiday-express-steam-dlc-giveaway)
 - **Epic Extras** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2027-01-07 — [Réclamer](https://www.gamerpower.com/open/epic-extras-epic-games-giveaway)
