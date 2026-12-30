@@ -1,9 +1,6 @@
-# Jeux gratuits & promos 100% — 2026-12-29
+# Jeux gratuits & promos 100% — 2026-12-30
 
-## 🆕 Nouveautés détectées (1)
-- **The Survivalists** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-30 — [Réclamer](https://www.gamerpower.com/open/the-survivalists-epic-games-giveaway)
-
-## Toutes les offres en cours (125)
+## Toutes les offres en cours (124)
 - **Jeu offert (giveaway en cours)** (GOG) — Giveaway GOG en cours —  — [Réclamer](https://www.gog.com/giveaway/claim)
 - **The Survivalists** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-30 — [Réclamer](https://www.gamerpower.com/open/the-survivalists-epic-games-giveaway)
 - **Two Skateboards Driving Simulator** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2027-01-10 — [Réclamer](https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway)
@@ -23,7 +20,6 @@
 - **Madness Inside** (PC, Itch.io, DRM-Free) — 100% gratuit (à réclamer) — 2026-12-31 — [Réclamer](https://www.gamerpower.com/open/madness-inside-itch-io-giveaway)
 - **The Lost Painter** (PC, Itch.io, DRM-Free) — 100% gratuit (à réclamer) — 2027-01-01 — [Réclamer](https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway)
 - **Maze Burrow** (PC, Itch.io, DRM-Free) — 100% gratuit (à réclamer) — 2027-01-05 — [Réclamer](https://www.gamerpower.com/open/maze-burrow-itch-io-giveaway)
-- **Teach My Little Sister How To Drive Playtest (Steam) Key Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — 2026-12-31 — [Réclamer](https://www.gamerpower.com/open/teach-my-little-sister-how-to-drive-playtest-steam-key-giveaway)
 - **Let My Family In Playtest (Steam) Key Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/let-my-family-in-playtest-steam-key-giveaway)
 - **Train Sim World 7: Metrolink Holiday Train Pack** (PC, Steam) — 100% gratuit (à réclamer) — 2027-01-04 — [Réclamer](https://www.gamerpower.com/open/train-sim-world-7-metrolink-holiday-train-pack-steam-dlc-giveaway)
 - **Train Simulator Classic: The Holiday Express (Steam) DLC Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — 2027-01-04 — [Réclamer](https://www.gamerpower.com/open/train-simulator-classic-the-holiday-express-steam-dlc-giveaway)
