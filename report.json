@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T13:37:37.683260+00:00",
-  "count": 124,
-  "new_count": 0,
+  "generated_at": "2026-12-30T23:49:05.821334+00:00",
+  "count": 122,
+  "new_count": 2,
   "offers": [
     {
       "platform": "GOG",
@@ -12,10 +12,18 @@
     },
     {
       "platform": "PC, Epic Games Store",
-      "title": "The Survivalists",
-      "price": "$24.99",
-      "url": "https://www.gamerpower.com/open/the-survivalists-epic-games-giveaway",
-      "end": "2026-12-30",
+      "title": "Another Crab's Treasure",
+      "price": "$29.99",
+      "url": "https://www.gamerpower.com/open/another-crabs-treasure-epic-games-giveaway",
+      "end": "2026-12-31",
+      "type": "100% gratuit (à réclamer)"
+    },
+    {
+      "platform": "PC, GOG",
+      "title": "Anna's Quest",
+      "price": "$19.99",
+      "url": "https://www.gamerpower.com/open/annas-quest-gog-giveaway",
+      "end": "2027-01-02",
       "type": "100% gratuit (à réclamer)"
     },
     {
@@ -152,14 +160,6 @@
       "price": "$2.99",
       "url": "https://www.gamerpower.com/open/maze-burrow-itch-io-giveaway",
       "end": "2027-01-05",
-      "type": "100% gratuit (à réclamer)"
-    },
-    {
-      "platform": "PC, Steam",
-      "title": "Let My Family In Playtest (Steam) Key Giveaway",
-      "price": "N/A",
-      "url": "https://www.gamerpower.com/open/let-my-family-in-playtest-steam-key-giveaway",
-      "end": "N/A",
       "type": "100% gratuit (à réclamer)"
     },
     {
@@ -359,22 +359,6 @@
       "title": "Fantasy Grounds Dragons NPC Dice Pack Volume 1 Steam Key Giveaway",
       "price": "$4.99",
       "url": "https://www.gamerpower.com/open/fantasy-grounds-dragons-npc-dice-pack-volume-1-steam-key-giveaway",
-      "end": "N/A",
-      "type": "100% gratuit (à réclamer)"
-    },
-    {
-      "platform": "PC, Steam",
-      "title": "Deadswitch Combat Vehicle Bundle Steam Key Giveaway",
-      "price": "$4.99",
-      "url": "https://www.gamerpower.com/open/deadswitch-combat-vehicle-bundle-steam-key-giveaway",
-      "end": "N/A",
-      "type": "100% gratuit (à réclamer)"
-    },
-    {
-      "platform": "PC, Steam",
-      "title": "Dwarven Realms (Steam) Key Giveaway",
-      "price": "$9.99",
-      "url": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway",
       "end": "N/A",
       "type": "100% gratuit (à réclamer)"
     },

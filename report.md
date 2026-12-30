@@ -1,8 +1,13 @@
 # Jeux gratuits & promos 100% — 2026-12-30
 
-## Toutes les offres en cours (124)
+## 🆕 Nouveautés détectées (2)
+- **Another Crab's Treasure** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-31 — [Réclamer](https://www.gamerpower.com/open/another-crabs-treasure-epic-games-giveaway)
+- **Anna's Quest** (PC, GOG) — 100% gratuit (à réclamer) — 2027-01-02 — [Réclamer](https://www.gamerpower.com/open/annas-quest-gog-giveaway)
+
+## Toutes les offres en cours (122)
 - **Jeu offert (giveaway en cours)** (GOG) — Giveaway GOG en cours —  — [Réclamer](https://www.gog.com/giveaway/claim)
-- **The Survivalists** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-30 — [Réclamer](https://www.gamerpower.com/open/the-survivalists-epic-games-giveaway)
+- **Another Crab's Treasure** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-31 — [Réclamer](https://www.gamerpower.com/open/another-crabs-treasure-epic-games-giveaway)
+- **Anna's Quest** (PC, GOG) — 100% gratuit (à réclamer) — 2027-01-02 — [Réclamer](https://www.gamerpower.com/open/annas-quest-gog-giveaway)
 - **Two Skateboards Driving Simulator** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2027-01-10 — [Réclamer](https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway)
 - **Together After Dark** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2027-01-02 — [Réclamer](https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway)
 - **Path of Exile 2: Conquerors of Wraeclast Mystery Box Giveaway** (PC, Steam, Epic Games Store, Playstation 5, Xbox Series X|S) — 100% gratuit (à réclamer) — 2027-01-08 — [Réclamer](https://www.gamerpower.com/open/path-of-exile-2-conquerors-of-wraeclast-mystery-box-pc-ps5-xbox-giveaway)
@@ -20,7 +25,6 @@
 - **Madness Inside** (PC, Itch.io, DRM-Free) — 100% gratuit (à réclamer) — 2026-12-31 — [Réclamer](https://www.gamerpower.com/open/madness-inside-itch-io-giveaway)
 - **The Lost Painter** (PC, Itch.io, DRM-Free) — 100% gratuit (à réclamer) — 2027-01-01 — [Réclamer](https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway)
 - **Maze Burrow** (PC, Itch.io, DRM-Free) — 100% gratuit (à réclamer) — 2027-01-05 — [Réclamer](https://www.gamerpower.com/open/maze-burrow-itch-io-giveaway)
-- **Let My Family In Playtest (Steam) Key Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/let-my-family-in-playtest-steam-key-giveaway)
 - **Train Sim World 7: Metrolink Holiday Train Pack** (PC, Steam) — 100% gratuit (à réclamer) — 2027-01-04 — [Réclamer](https://www.gamerpower.com/open/train-sim-world-7-metrolink-holiday-train-pack-steam-dlc-giveaway)
 - **Train Simulator Classic: The Holiday Express (Steam) DLC Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — 2027-01-04 — [Réclamer](https://www.gamerpower.com/open/train-simulator-classic-the-holiday-express-steam-dlc-giveaway)
 - **Epic Extras** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2027-01-07 — [Réclamer](https://www.gamerpower.com/open/epic-extras-epic-games-giveaway)
@@ -46,8 +50,6 @@
 - **RIDE 6 Welcome Bikes Pack Steam Key Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/ride-6-welcome-bikes-pack-steam-key-giveaway)
 - **Battle Ram** (PC, DRM-Free) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/battle-ram-pc-giveaway)
 - **Fantasy Grounds Dragons NPC Dice Pack Volume 1 Steam Key Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/fantasy-grounds-dragons-npc-dice-pack-volume-1-steam-key-giveaway)
-- **Deadswitch Combat Vehicle Bundle Steam Key Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/deadswitch-combat-vehicle-bundle-steam-key-giveaway)
-- **Dwarven Realms (Steam) Key Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway)
 - **GOALS: AMD Kit Key Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/goals-amd-kit-steam-key-giveaway)
 - **Sleep Demon** (PC, Itch.io, DRM-Free) — 100% gratuit (à réclamer) — 2027-01-01 — [Réclamer](https://www.gamerpower.com/open/sleep-demon-itchio-giveaway)
 - **Crystal Saga Nova: Free Gift Pack Keys** (PC) — 100% gratuit (à réclamer) — 2028-01-01 — [Réclamer](https://www.gamerpower.com/open/crystal-saga-nova-free-gift-pack-keys)
