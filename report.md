@@ -1,10 +1,6 @@
-# Jeux gratuits & promos 100% — 2026-12-30
+# Jeux gratuits & promos 100% — 2026-12-31
 
-## 🆕 Nouveautés détectées (2)
-- **Another Crab's Treasure** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-31 — [Réclamer](https://www.gamerpower.com/open/another-crabs-treasure-epic-games-giveaway)
-- **Anna's Quest** (PC, GOG) — 100% gratuit (à réclamer) — 2027-01-02 — [Réclamer](https://www.gamerpower.com/open/annas-quest-gog-giveaway)
-
-## Toutes les offres en cours (122)
+## Toutes les offres en cours (121)
 - **Jeu offert (giveaway en cours)** (GOG) — Giveaway GOG en cours —  — [Réclamer](https://www.gog.com/giveaway/claim)
 - **Another Crab's Treasure** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-31 — [Réclamer](https://www.gamerpower.com/open/another-crabs-treasure-epic-games-giveaway)
 - **Anna's Quest** (PC, GOG) — 100% gratuit (à réclamer) — 2027-01-02 — [Réclamer](https://www.gamerpower.com/open/annas-quest-gog-giveaway)
@@ -66,7 +62,6 @@
 - **Deadswitch Combat: Weapons Skins Steam Key Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/deadswitch-combat-weapons-skins-steam-key-giveaway)
 - **KARDS Special Bundle Key Giveaway** (PC) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/kards-special-bundle-key-giveaway)
 - **Chop Shop Playtest (Steam) Key Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/chop-shop-playtest-steam-key-giveaway)
-- **Endless Space 2 - Untold Tales DLC** (PC, Steam) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/endless-space-2-untold-tales-dlc-steam-giveaway)
 - **Untrusted 10K Credits Key Giveaway** (PC) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/untrusted-10k-credits-key-giveaway)
 - **GigaBash** (PC) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/gigabash-pc-giveaway)
 - **Tomb Raider Legacy of Atlantis: Lara Croft Wetsuit Skin Giveaway** (PC, Playstation 5, Xbox One) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/tomb-raider-legacy-of-atlantis-lara-croft-wetsuit-skin-giveaway)
