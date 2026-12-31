@@ -1,8 +1,13 @@
 # Jeux gratuits & promos 100% — 2026-12-31
 
+## 🆕 Nouveautés détectées (2)
+- **Mark of the Deep** (Epic Games Store, iOS, Android) — 100% gratuit (à réclamer) — 2027-01-07 — [Réclamer](https://www.gamerpower.com/open/mark-of-the-deep-mobile-epic-games-giveaway)
+- **PAYDAY 3** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2027-01-07 — [Réclamer](https://www.gamerpower.com/open/payday-3-epic-games-giveaway)
+
 ## Toutes les offres en cours (121)
 - **Jeu offert (giveaway en cours)** (GOG) — Giveaway GOG en cours —  — [Réclamer](https://www.gog.com/giveaway/claim)
-- **Another Crab's Treasure** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2026-12-31 — [Réclamer](https://www.gamerpower.com/open/another-crabs-treasure-epic-games-giveaway)
+- **Mark of the Deep** (Epic Games Store, iOS, Android) — 100% gratuit (à réclamer) — 2027-01-07 — [Réclamer](https://www.gamerpower.com/open/mark-of-the-deep-mobile-epic-games-giveaway)
+- **PAYDAY 3** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2027-01-07 — [Réclamer](https://www.gamerpower.com/open/payday-3-epic-games-giveaway)
 - **Anna's Quest** (PC, GOG) — 100% gratuit (à réclamer) — 2027-01-02 — [Réclamer](https://www.gamerpower.com/open/annas-quest-gog-giveaway)
 - **Two Skateboards Driving Simulator** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2027-01-10 — [Réclamer](https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway)
 - **Together After Dark** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2027-01-02 — [Réclamer](https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway)
@@ -11,7 +16,6 @@
 - **Labyrinthine Dreams** (PC, Itch.io) — 100% gratuit (à réclamer) — 2027-01-05 — [Réclamer](https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway)
 - **What Happened to Squad 7** (PC, Itch.io) — 100% gratuit (à réclamer) — 2027-01-05 — [Réclamer](https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-giveaway)
 - **Exit Limbo: Opening** (PC, DRM-Free) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/exit-limbo-opening-pc)
-- **Calico** (Epic Games Store, Android, iOS) — 100% gratuit (à réclamer) — 2026-12-31 — [Réclamer](https://www.gamerpower.com/open/calico-mobile-giveaway)
 - **NIGHTBELL** (PC, Itch.io, DRM-Free) — 100% gratuit (à réclamer) — 2026-12-31 — [Réclamer](https://www.gamerpower.com/open/nightbell-itch-io-giveaway)
 - **Dire Echo** (PC, Itch.io, DRM-Free) — 100% gratuit (à réclamer) — 2026-12-31 — [Réclamer](https://www.gamerpower.com/open/dire-echo-itchio-giveaway)
 - **Liminal Lane** (PC, Itch.io, DRM-Free) — 100% gratuit (à réclamer) — 2027-01-01 — [Réclamer](https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway)

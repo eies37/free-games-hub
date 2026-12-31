@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T13:51:28.385003+00:00",
+  "generated_at": "2026-12-31T23:07:31.927511+00:00",
   "count": 121,
-  "new_count": 0,
+  "new_count": 2,
   "offers": [
     {
       "platform": "GOG",
@@ -11,11 +11,19 @@
       "type": "Giveaway GOG en cours"
     },
     {
+      "platform": "Epic Games Store, iOS, Android",
+      "title": "Mark of the Deep",
+      "price": "$19.99",
+      "url": "https://www.gamerpower.com/open/mark-of-the-deep-mobile-epic-games-giveaway",
+      "end": "2027-01-07",
+      "type": "100% gratuit (à réclamer)"
+    },
+    {
       "platform": "PC, Epic Games Store",
-      "title": "Another Crab's Treasure",
+      "title": "PAYDAY 3",
       "price": "$29.99",
-      "url": "https://www.gamerpower.com/open/another-crabs-treasure-epic-games-giveaway",
-      "end": "2026-12-31",
+      "url": "https://www.gamerpower.com/open/payday-3-epic-games-giveaway",
+      "end": "2027-01-07",
       "type": "100% gratuit (à réclamer)"
     },
     {
@@ -80,14 +88,6 @@
       "price": "$6.99",
       "url": "https://www.gamerpower.com/open/exit-limbo-opening-pc",
       "end": "N/A",
-      "type": "100% gratuit (à réclamer)"
-    },
-    {
-      "platform": "Epic Games Store, Android, iOS",
-      "title": "Calico",
-      "price": "$11.99",
-      "url": "https://www.gamerpower.com/open/calico-mobile-giveaway",
-      "end": "2026-12-31",
       "type": "100% gratuit (à réclamer)"
     },
     {
