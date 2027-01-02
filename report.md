@@ -1,6 +1,6 @@
-# Jeux gratuits & promos 100% — 2027-01-01
+# Jeux gratuits & promos 100% — 2027-01-02
 
-## Toutes les offres en cours (114)
+## Toutes les offres en cours (109)
 - **Jeu offert (giveaway en cours)** (GOG) — Giveaway GOG en cours —  — [Réclamer](https://www.gog.com/giveaway/claim)
 - **Mark of the Deep** (Epic Games Store, iOS, Android) — 100% gratuit (à réclamer) — 2027-01-07 — [Réclamer](https://www.gamerpower.com/open/mark-of-the-deep-mobile-epic-games-giveaway)
 - **PAYDAY 3** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2027-01-07 — [Réclamer](https://www.gamerpower.com/open/payday-3-epic-games-giveaway)
@@ -8,16 +8,12 @@
 - **Two Skateboards Driving Simulator** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2027-01-10 — [Réclamer](https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway)
 - **Together After Dark** (PC, Epic Games Store) — 100% gratuit (à réclamer) — 2027-01-02 — [Réclamer](https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway)
 - **Path of Exile 2: Conquerors of Wraeclast Mystery Box Giveaway** (PC, Steam, Epic Games Store, Playstation 5, Xbox Series X|S) — 100% gratuit (à réclamer) — 2027-01-08 — [Réclamer](https://www.gamerpower.com/open/path-of-exile-2-conquerors-of-wraeclast-mystery-box-pc-ps5-xbox-giveaway)
-- **Hotdog Killer** (PC, Itch.io) — 100% gratuit (à réclamer) — 2027-01-01 — [Réclamer](https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway)
 - **Labyrinthine Dreams** (PC, Itch.io) — 100% gratuit (à réclamer) — 2027-01-05 — [Réclamer](https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway)
 - **What Happened to Squad 7** (PC, Itch.io) — 100% gratuit (à réclamer) — 2027-01-05 — [Réclamer](https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-giveaway)
 - **Exit Limbo: Opening** (PC, DRM-Free) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/exit-limbo-opening-pc)
-- **Liminal Lane** (PC, Itch.io, DRM-Free) — 100% gratuit (à réclamer) — 2027-01-01 — [Réclamer](https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway)
 - **Easy as Pi** (PC, Itch.io) — 100% gratuit (à réclamer) — 2027-01-05 — [Réclamer](https://www.gamerpower.com/open/easy-as-pi-itch-io-giveaway)
 - **Assassin at Crimson Keep** (PC, Itch.io, DRM-Free) — 100% gratuit (à réclamer) — 2027-01-05 — [Réclamer](https://www.gamerpower.com/open/assassin-at-crimson-keep)
-- **Liminal Space Holiday** (PC, Itch.io, DRM-Free) — 100% gratuit (à réclamer) — 2027-01-01 — [Réclamer](https://www.gamerpower.com/open/liminal-space-holiday-itch-io-giveaway)
 - **Madness Inside** (PC, Itch.io, DRM-Free) — 100% gratuit (à réclamer) — 2027-12-31 — [Réclamer](https://www.gamerpower.com/open/madness-inside-itch-io-giveaway)
-- **The Lost Painter** (PC, Itch.io, DRM-Free) — 100% gratuit (à réclamer) — 2027-01-01 — [Réclamer](https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway)
 - **Maze Burrow** (PC, Itch.io, DRM-Free) — 100% gratuit (à réclamer) — 2027-01-05 — [Réclamer](https://www.gamerpower.com/open/maze-burrow-itch-io-giveaway)
 - **Train Sim World 7: Metrolink Holiday Train Pack** (PC, Steam) — 100% gratuit (à réclamer) — 2027-01-04 — [Réclamer](https://www.gamerpower.com/open/train-sim-world-7-metrolink-holiday-train-pack-steam-dlc-giveaway)
 - **Train Simulator Classic: The Holiday Express (Steam) DLC Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — 2027-01-04 — [Réclamer](https://www.gamerpower.com/open/train-simulator-classic-the-holiday-express-steam-dlc-giveaway)
@@ -41,7 +37,6 @@
 - **Battle Ram** (PC, DRM-Free) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/battle-ram-pc-giveaway)
 - **Fantasy Grounds Dragons NPC Dice Pack Volume 1 Steam Key Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/fantasy-grounds-dragons-npc-dice-pack-volume-1-steam-key-giveaway)
 - **GOALS: AMD Kit Key Giveaway** (PC, Steam) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/goals-amd-kit-steam-key-giveaway)
-- **Sleep Demon** (PC, Itch.io, DRM-Free) — 100% gratuit (à réclamer) — 2027-01-01 — [Réclamer](https://www.gamerpower.com/open/sleep-demon-itchio-giveaway)
 - **Crystal Saga Nova: Free Gift Pack Keys** (PC) — 100% gratuit (à réclamer) — 2028-01-01 — [Réclamer](https://www.gamerpower.com/open/crystal-saga-nova-free-gift-pack-keys)
 - **Neverwinter: Cape of the Noble North Key Giveaway** (PC) — 100% gratuit (à réclamer) — N/A — [Réclamer](https://www.gamerpower.com/open/neverwinter-cape-of-the-noble-north-key-giveaway)
 - **007 First Light: Ops Radiant Outfit Key Giveaway** (PC, Playstation 5, Xbox Series X|S, Nintendo Switch) — 100% gratuit (à réclamer) — 2027-05-27 — [Réclamer](https://www.gamerpower.com/open/007-first-light-ops-radiant-outfit-key-giveaway)
